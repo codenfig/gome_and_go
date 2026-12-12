@@ -1,0 +1,5 @@
+assets/*.mp3
+assets/*.wav
+outputs/
+*.blend1
+__pycache__/
